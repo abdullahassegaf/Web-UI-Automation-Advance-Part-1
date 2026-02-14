@@ -29,7 +29,7 @@ describe("Sauce Demo Login Test", function () {
       await driver.sleep(3000);
       await driver.quit();
    });
-   it("visit sauce demo and login and sort Z to A", async function () {
+   it("sort Z to A", async function () {
       let buttonSort = await driver.findElement(
          By.xpath('//*[@class="product_sort_container"]'),
       );
